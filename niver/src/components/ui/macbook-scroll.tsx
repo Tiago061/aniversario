@@ -30,11 +30,13 @@ export const MacbookScroll = ({
   showGradient,
   title,
   badge,
+  
 }: {
   src?: string;
   showGradient?: boolean;
   title?: string | React.ReactNode;
   badge?: React.ReactNode;
+
 }) => {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
@@ -77,11 +79,6 @@ export const MacbookScroll = ({
         }}
         className="mb-20 text-center text-3xl font-bold text-white dark:text-white"
       >
-        {title || (
-          <span>
-            4 de outubro, o dia mais especial!🎆 <br /> A data que Deus realizou a mais linda criação.😍
-          </span>
-        )}
       </motion.h2>
       {/* Lid */}
       <Lid
